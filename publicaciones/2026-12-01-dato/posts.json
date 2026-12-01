@@ -1,0 +1,18 @@
+{
+  "posts": [
+    {
+      "id": "01-dato-galgos",
+      "tipo": "dato",
+      "fondo": "menta",
+      "acento": "naranjo",
+      "pildora": "¿Sabías que...?",
+      "titulo": "Los galgos corren a más de *55 km/h*",
+      "texto": "El récord mundial es de unos 67 km/h. Al correr, pasan hasta el 75% del tiempo en el aire.",
+      "fuente": "American Kennel Club",
+      "animal": "perro_claro",
+      "cta": "¡Pura velocidad!",
+      "cta_sub": "Y después, siesta",
+      "caption": "¿Sabías que...? 🐕💨\n\nLos galgos pueden correr a más de 55 km/h, y el récord mundial es de unos 67 km/h 🤯 Son de los perros más rápidos del mundo.\n\nAdemás, cuando corren a toda velocidad pasan hasta el 75% del tiempo con las cuatro patas en el aire ✨ ¡Casi vuelan!\n\n¿Tu peludito es más de carreras o de siestas? Cuéntanos en los comentarios 👇\n\n#michiguaupet #datoscuriosos #chile #perros #vidadeperros #adoptanocompres"
+    }
+  ]
+}
