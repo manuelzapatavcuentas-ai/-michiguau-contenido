@@ -1,0 +1,18 @@
+{
+  "posts": [
+    {
+      "id": "01-dato-orejas-perro",
+      "tipo": "dato",
+      "fondo": "crema",
+      "acento": "turquesa",
+      "pildora": "¿Sabías que...?",
+      "titulo": "Los perros tienen *18 músculos* en cada oreja",
+      "texto": "Con ellos inclinan, levantan y giran las orejas para captar sonidos y mostrar cómo se sienten.",
+      "fuente": "VCA Animal Hospitals",
+      "animal": "perro_cafe",
+      "cta": "¡Orejitas expresivas!",
+      "cta_sub": "¿Cómo pone las orejas tu perrito?",
+      "caption": "¿Sabías que...? 🐶👂\n\nLos perros tienen al menos 18 músculos en cada oreja 🤯 Gracias a ellos pueden inclinarlas, levantarlas y girarlas hacia donde viene un sonido.\n\nY no solo sirven para escuchar: con sus orejitas también nos cuentan cómo se sienten ✨ alertas, curiosos, tranquilos o con ganas de jugar.\n\n¿Cómo pone las orejas tu perrito cuando escucha su nombre? Cuéntanos en los comentarios 👇\n\n#michiguaupet #datoscuriosos #chile #perros #vidadeperros #perrosygatos"
+    }
+  ]
+}
