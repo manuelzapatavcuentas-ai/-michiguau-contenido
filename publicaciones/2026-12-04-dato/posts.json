@@ -1,0 +1,18 @@
+{
+  "posts": [
+    {
+      "id": "01-dato-parpadeo-gato",
+      "tipo": "dato",
+      "fondo": "rosado_claro",
+      "acento": "morado",
+      "pildora": "¿Sabías que...?",
+      "titulo": "El *parpadeo lento* de un gato es como una sonrisa",
+      "texto": "Un estudio mostró que si les parpadeas lento, suelen responder igual y se acercan con más confianza.",
+      "fuente": "Universidad de Sussex",
+      "animal": "gato",
+      "cta": "¡Pruébalo hoy!",
+      "cta_sub": "¿Tu michi te devuelve el parpadeo?",
+      "caption": "¿Sabías que...? 🐱😌\n\nCuando un gato te mira y cierra los ojos lentamente, es su forma de mostrar que está tranquilo y en confianza ✨ ¡Es como una sonrisa gatuna!\n\nInvestigadores de la Universidad de Sussex descubrieron que si tú le haces un parpadeo lento, es más probable que tu michi te responda igual y se acerque a ti 💕\n\n¿Lo has probado? Cuéntanos en los comentarios si tu gatito te devolvió el parpadeo 👇\n\n#michiguaupet #datoscuriosos #chile #gatos #michis #amantesdelosgatos"
+    }
+  ]
+}
