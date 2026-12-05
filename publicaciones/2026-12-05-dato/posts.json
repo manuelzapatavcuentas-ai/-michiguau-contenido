@@ -1,0 +1,18 @@
+{
+  "posts": [
+    {
+      "id": "01-dato-perros-suenan",
+      "tipo": "dato",
+      "fondo": "amarillo",
+      "acento": "morado",
+      "pildora": "¿Sabías que...?",
+      "titulo": "Los perros *sueñan* mientras duermen",
+      "texto": "En la fase REM mueven las patas y los ojos, y hasta ladran bajito. Los perros pequeños sueñan más seguido.",
+      "fuente": "American Kennel Club",
+      "animal": "perro",
+      "cta": "¡Dulces sueños, guau!",
+      "cta_sub": "¿Tu perro corre dormido?",
+      "caption": "¿Sabías que...? 🐶💤\n\nLos perros sueñan igual que nosotros 🌙 Durante la fase REM del sueño puedes ver cómo mueven las patitas, los ojos bajo los párpados y hasta sueltan ladriditos ✨\n\nY otro detalle: los perros pequeños, los cachorros y los perritos mayores suelen soñar más seguido 💕 Los científicos creen que repasan lo que vivieron durante el día... ¡como ese paseo lleno de olores! 👃🌳\n\n¿Tu perrito corre o ladra mientras duerme? Cuéntanos en los comentarios 👇\n\n#michiguaupet #datoscuriosos #chile #perros #perrosdechile #amantesdelosperros"
+    }
+  ]
+}
