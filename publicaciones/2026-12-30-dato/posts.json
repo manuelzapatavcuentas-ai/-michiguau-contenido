@@ -1,0 +1,18 @@
+{
+  "posts": [
+    {
+      "id": "01-dato-patas-palmeadas",
+      "tipo": "dato",
+      "fondo": "celeste",
+      "acento": "naranjo",
+      "pildora": "¿Sabías que...?",
+      "titulo": "Algunos perros tienen *patas palmeadas*",
+      "texto": "El terranova y el perro de agua portugués tienen membranas entre los dedos que los ayudan a nadar.",
+      "fuente": "American Kennel Club",
+      "animal": "perro",
+      "cta": "¡Al agua, guau!",
+      "cta_sub": "¿Tu perro ama nadar?",
+      "caption": "¿Sabías que...? 🐶🌊\n\nAlgunos perros tienen patas palmeadas 🤯 Razas como el terranova y el perro de agua portugués tienen una membrana de piel entre los dedos, ¡como pequeñas aletas! 🐾\n\nJunto a su pelaje resistente al agua y su cuerpo fuerte, eso los convierte en nadadores natos ✨ De hecho, el terranova es famoso como perro de rescate acuático 🛟\n\n¿A tu perrito le gusta el agua o prefiere mirarla de lejos? Cuéntanos en los comentarios 👇\n\n#michiguaupet #datoscuriosos #chile #perros #vidadeperros #perrosygatos"
+    }
+  ]
+}
