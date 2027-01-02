@@ -1,0 +1,18 @@
+{
+  "posts": [
+    {
+      "id": "01-dato-olfato-3d",
+      "tipo": "dato",
+      "fondo": "menta",
+      "acento": "naranjo",
+      "pildora": "¿Sabías que...?",
+      "titulo": "Los perros huelen *en 3D*",
+      "texto": "Pueden oler por separado con cada fosa nasal. Su cerebro compara ambos olores para saber de dónde vienen.",
+      "fuente": "PetMD",
+      "animal": "perro_cafe",
+      "cta": "¡Una nariz con GPS!",
+      "cta_sub": "¿Tu perrito rastrea todo?",
+      "caption": "¿Sabías que...? 🐶👃\n\nTu perrito puede oler por separado con cada fosa nasal 🤯 Su cerebro compara lo que capta cada lado y así descubre desde dónde viene un olor 🧭✨\n\nPor eso mueve tanto la nariz cuando rastrea: ¡está armando un mapa de olores en 3D! 🗺️🐾 Y por eso le encanta buscar premios escondidos en una alfombra olfativa 💚\n\n¿Tu perrito es de los que huele TODO en el paseo? Cuéntanos en los comentarios 👇\n\n#michiguaupet #datoscuriosos #chile #perros #perrosdechile #olfato"
+    }
+  ]
+}
